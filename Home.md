@@ -1,4 +1,4 @@
 Welcome to the problem07 wiki!
 
-### #トップディレクトリにてmigrationコマンドを実行する。
+### #ルートディレクトリにてmigrationコマンドを実行する。
 $php index.php migrate latest 
